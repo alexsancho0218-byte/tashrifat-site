@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تشریفات مجالس لوکس | خدمات آنلاین</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+            color: var(--dark);
+        }
+        header {
+            background: var(--dark);
+            color: var(--gold);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1200x600');
+            height: 400px;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+        .btn {
+            background: var(--gold);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        footer { background: var(--dark); color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>تشریفات رویایی</h1>
+    <p>برگزارکننده مجلل‌ترین مجالس و میهمانی‌ها</p>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>شبی به‌یادماندنی طراحی می‌کنیم</h2>
+        <p>مشاوره و رزرو آنلاین منوهای جدید ۲۰۲۶</p>
+    </div>
+</section>
+
+<section class="services">
+    <div class="card">
+        <h3>تالار و باغ</h3>
+        <p>انتخاب بهترین لوکیشن‌ها متناسب با بودجه شما</p>
+    </div>
+    <div class="card">
+        <h3>کاتترینگ و غذا</h3>
+        <p>منوهای متنوع ایرانی و فرنگی با تست زنده</p>
+    </div>
+    <div class="card">
+        <h3>دیزاین و گل‌آرایی</h3>
+        <p>جدیدترین متدهای ژورنالی و روستیک</p>
+    </div>
+</section>
+
+<div style="text-align: center; padding: 40px;">
+    <h2>خدمات آنلاین جدید</h2>
+    <p>شما می‌توانید از طریق فرم زیر درخواست مشاوره رایگان ثبت کنید.</p>
+    <a href="https://wa.me/YOURNUMBER" class="btn">ارتباط سریع در واتس‌اپ</a>
+</div>
+
+<footer>
+    <p>© ۲۰۲۶ تمامی حقوق برای تشریفات محفوظ است</p>
+</footer>
+
+</body>
+</html>
